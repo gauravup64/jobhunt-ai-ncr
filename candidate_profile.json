@@ -1,0 +1,72 @@
+{
+  "overall_experience": "10+ years",
+  "target_roles": [
+    "ETL QA Lead",
+    "Data QA Lead",
+    "QA Lead",
+    "Test Lead",
+    "Test Manager",
+    "Senior QA",
+    "ETL Tester",
+    "Data Quality",
+    "Migration Testing",
+    "BFSI QA"
+  ],
+  "domains": [
+    "BFSI",
+    "Insurance",
+    "Financial Services",
+    "Wealth Management",
+    "Capital Markets",
+    "Fund Operations"
+  ],
+  "skills": [
+    "ETL Testing",
+    "Data Warehouse Testing",
+    "SQL",
+    "Oracle",
+    "SQL Developer",
+    "QuerySurge",
+    "DBT",
+    "Functional Testing",
+    "Manual Testing",
+    "API Testing",
+    "Insomnia",
+    "Jira",
+    "TestRail",
+    "Data Migration",
+    "Data Reconciliation",
+    "Python",
+    "Playwright"
+  ],
+  "preferred_locations": [
+    "Noida",
+    "Greater Noida",
+    "Delhi NCR",
+    "Gurugram",
+    "Bhopal",
+    "Indore",
+    "Jaipur"
+  ],
+  "remote_india": true,
+  "salary_target_inr_lpa": {
+    "minimum": 18,
+    "preferred": 22
+  },
+  "skill_levels": {
+    "ETL Testing": "Core",
+    "Data Warehouse Testing": "Core",
+    "SQL": "Core",
+    "Oracle": "Core",
+    "Functional Testing": "Core",
+    "Manual Testing": "Core",
+    "QuerySurge": "Experienced",
+    "API Testing": "Working",
+    "Insomnia": "Working",
+    "Jira": "Working",
+    "TestRail": "Working",
+    "DBT": "Exposure",
+    "Python": "Beginner / learning",
+    "Playwright": "Learning"
+  }
+}

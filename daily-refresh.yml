@@ -1,0 +1,51 @@
+name: JOBHUNT AI Daily India Job Refresh
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "jobhunt.py"
+      - "company_boards.json"
+      - "scripts/refresh_jobs.py"
+      - ".github/workflows/daily-refresh.yml"
+  schedule:
+    - cron: "30 3 * * *" # 09:00 Asia/Kolkata
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-job-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Fetch and rank Indian jobs
+        run: python scripts/refresh_jobs.py
+      - name: Persist latest job snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jobs_latest.json
+          if git diff --cached --quiet; then
+            echo "No job feed changes to commit."
+          else
+            git fetch origin main
+            git reset --mixed origin/main
+            git add data/jobs_latest.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Refresh India job feed snapshot"
+              git push
+            else
+              echo "Snapshot unchanged."
+            fi
+          fi

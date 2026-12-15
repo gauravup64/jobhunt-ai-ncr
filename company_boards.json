@@ -1,0 +1,59 @@
+{
+  "preferred_locations": [
+    "Noida",
+    "Delhi NCR",
+    "Gurugram",
+    "Bhopal",
+    "Indore",
+    "Jaipur",
+    "Greater Noida"
+  ],
+  "include_arbeitnow": false,
+  "greenhouse": [],
+  "lever": [],
+  "ashby": [],
+  "smartrecruiters": [
+    {
+      "slug": "Sutherland",
+      "company": "Sutherland"
+    }
+  ],
+  "workday": [
+    {
+      "host": "genpact.wd108.myworkdayjobs.com",
+      "tenant": "genpact",
+      "site": "external_careers",
+      "company": "Genpact",
+      "keywords": [
+        "QA",
+        "ETL",
+        "Testing",
+        "Data Quality",
+        "Quality Assurance",
+        "Test Lead",
+        "QA Lead",
+        "ETL QA",
+        "ETL Test Lead",
+        "Tech Lead Testing QA",
+        "Test Manager",
+        "Data Testing",
+        "Migration Testing",
+        "Noida",
+        "Greater Noida",
+        "Delhi NCR",
+        "Gurugram",
+        "Bhopal",
+        "Indore",
+        "Jaipur"
+      ]
+    }
+  ],
+  "career_pages": [],
+  "breezy": [
+    {
+      "slug": "nucleusteq",
+      "company": "NucleusTeq"
+    }
+  ],
+  "rss_feeds": []
+}
